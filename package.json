@@ -18,7 +18,7 @@
     "format": "prettier --write src/",
     "supabase:init": "supabase init",
     "supabase:login": "supabase login",
-    "supabase:link": "supabase link --project-ref ywvmwabfhimghehyqaxr",
+    "supabase:link": "supabase link --project-ref eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImhlZnl4eXFpYmRkY2JqY2tldHN6Iiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc2MTI1NDQ2NSwiZXhwIjoyMDc2ODMwNDY1fQ.M7xR1unItUd_hZr0LNjeFu2WW5yAetP3oCzrl79YZaQ",
     "db:migrate:new": "supabase migration new carreras",
     "db:reset": "supabase db reset --linked",
     "db:seed": "node --env-file=.env database/seed.js"
